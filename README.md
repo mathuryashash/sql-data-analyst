@@ -1,4 +1,16 @@
-# SQL Data Analyst — OpenEnv Environment
+---
+title: SQL Data Analyst
+emoji: 📊
+colorFrom: gray
+colorTo: green
+sdk: docker
+sdk_version: "0.1"
+app_file: app.py
+pinned: false
+license: mit
+---
+
+An RL training environment where an AI agent learns to answer business intelligence questions by writing and executing SQL queries against a live database.
 
 An RL training environment where an AI agent learns to answer business intelligence questions by writing and executing SQL queries against a live database.
 
