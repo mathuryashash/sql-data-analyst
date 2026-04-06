@@ -4,7 +4,7 @@ import json
 import textwrap
 from typing import List
 from openai import OpenAI
-from client import SQLAnalystClient as SQLAnalystEnv
+from client import SQLAnalystClient
 from env import Action as SQLAction
 
 DEBUG = True

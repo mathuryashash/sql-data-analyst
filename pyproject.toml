@@ -23,7 +23,7 @@ dependencies = [
 ]
 
 [project.scripts]
-openenv-sql-analyst = "server.app:main"
+server = "server.app:main"
 
 [project.optional-dependencies]
 dev = [
