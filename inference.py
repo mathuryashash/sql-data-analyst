@@ -115,13 +115,13 @@ def extract_sql_or_answer(action_str: str):
 
 
 def main():
-    api_key = os.environ.get("HF_TOKEN") or os.environ.get("OPENAI_API_KEY")
+    api_key = os.environ.get("API_KEY") or os.environ.get("HF_TOKEN") or os.environ.get("OPENAI_API_KEY")
     base_url = os.environ.get("API_BASE_URL", "https://api.openai.com/v1")
     model_name = os.environ.get("MODEL_NAME", "gpt-4o-mini")
     env_url = os.environ.get("OPENENV_URL")
 
     if not api_key:
-        print("Error: Set HF_TOKEN or OPENAI_API_KEY environment variable")
+        print("Error: Set API_KEY, HF_TOKEN, or OPENAI_API_KEY environment variable")
         return
 
     client = OpenAI(base_url=base_url, api_key=api_key)
